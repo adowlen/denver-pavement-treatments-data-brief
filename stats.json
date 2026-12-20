@@ -1,0 +1,133 @@
+{
+  "total_segments": 29728,
+  "rated_segments": 24209,
+  "blank_ocr_segments": 5519,
+  "lane_miles_total": 6222.6,
+  "lane_miles_rated": 5872.0,
+  "ocr_counts": {
+    "(blank)": 5519,
+    "Failed": 1450,
+    "Good": 8659,
+    "Excellent": 1755,
+    "Poor": 1776,
+    "Fair": 9639,
+    "Very Poor": 930
+  },
+  "ocr_lane_miles": {
+    "Excellent": 419.5,
+    "Good": 2152.4,
+    "Fair": 2299.6,
+    "Poor": 426.3,
+    "Very Poor": 223.9,
+    "Failed": 350.3,
+    "(blank)": 350.6
+  },
+  "poor_or_worse_segments": 4156,
+  "poor_or_worse_share_rated_pct": 17.2,
+  "poor_or_worse_lane_miles": 1000.4,
+  "poor_or_worse_lane_share_rated_pct": 17.0,
+  "poor_no_committed_year": 1218,
+  "poor_past_committed_year": 208,
+  "poor_future_committed_year": 2730,
+  "poor_no_future_committed_year": 1426,
+  "poor_by_ocr": {
+    "Failed": 1450,
+    "Poor": 1776,
+    "Very Poor": 930
+  },
+  "poor_treatments": {
+    "HIPR": 524,
+    "Mill and Overlay": 2053,
+    "(blank)": 1012,
+    "Chip Seal": 390,
+    "Contract Mill and Overlay": 74,
+    "Concrete Repair": 79,
+    "Observed 2020 CHIP SEAL": 3,
+    "Reconstruct": 3,
+    "Extensive Patch": 1,
+    "GO Bond": 11,
+    "Concrete Panels": 4,
+    "External Paving - Littleton": 2
+  },
+  "treatments_all": {
+    "(blank)": 11740,
+    "HIPR": 4188,
+    "Mill and Overlay": 7750,
+    "Chip Seal": 4794,
+    "Contract Mill and Overlay": 500,
+    "GO Bond": 175,
+    "Reconstruct": 76,
+    "Concrete Repair": 443,
+    "Observed 2020 CHIP SEAL": 32,
+    "Full Depth Paving": 3,
+    "External Paving": 2,
+    "Extensive Patch": 2,
+    "Bond Reconstruct": 6,
+    "Full Reconstruction": 4,
+    "Concrete Panels": 4,
+    "External Paving - Littleton": 5,
+    "Central 70 Project": 4
+  },
+  "class_counts": {
+    "(blank)": 5156,
+    "ASP": 23298,
+    "JCP": 936,
+    "STR": 38,
+    "STR_A": 53,
+    "JCP Bridge": 51,
+    "JCP CBD": 160,
+    "STR_C": 21,
+    "JCP RRX": 15
+  },
+  "poor_by_class": {
+    "ASP": 3881,
+    "JCP": 207,
+    "JCP Bridge": 18,
+    "JCP CBD": 39,
+    "JCP RRX": 11
+  },
+  "top_streets_poor_segments": [
+    [
+      "E 16TH AVE",
+      53
+    ],
+    [
+      "E 13TH AVE",
+      43
+    ],
+    [
+      "N QUEBEC ST",
+      43
+    ],
+    [
+      "N SPEER BLVD",
+      38
+    ],
+    [
+      "E 8TH AVE",
+      37
+    ],
+    [
+      "E 1ST AVE",
+      35
+    ],
+    [
+      "E 14TH AVE",
+      31
+    ],
+    [
+      "E ANDREWS DR",
+      31
+    ],
+    [
+      "N MONACO STREET PKWY",
+      31
+    ],
+    [
+      "E 29TH AVE",
+      30
+    ]
+  ],
+  "per_day_note": "derived human scale in brief only",
+  "one_in_x_rated_poor_derived": 5.8
+}

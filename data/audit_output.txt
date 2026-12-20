@@ -1,0 +1,8 @@
+total_segments=29728
+Counter(EstimatedOCR)={'(blank)': 5519, 'Failed': 1450, 'Good': 8659, 'Excellent': 1755, 'Poor': 1776, 'Fair': 9639, 'Very Poor': 930}
+Counter(CCD_Treatment)={'(blank)': 11740, 'HIPR': 4188, 'Mill and Overlay': 7750, 'Chip Seal': 4794, 'Contract Mill and Overlay': 500, 'GO Bond': 175, 'Reconstruct': 76, 'Concrete Repair': 443, 'Observed 2020 CHIP SEAL': 32, 'Full Depth Paving': 3, 'External Paving': 2, 'Extensive Patch': 2, 'Bond Reconstruct': 6, 'Full Reconstruction': 4, 'Concrete Panels': 4, 'External Paving - Littleton': 5, 'Central 70 Project': 4}
+Counter(PavementClassification)={'(blank)': 5156, 'ASP': 23298, 'JCP': 936, 'STR': 38, 'STR_A': 53, 'JCP Bridge': 51, 'JCP CBD': 160, 'STR_C': 21, 'JCP RRX': 15}
+Counter(Committed_Year)={'(blank)': 13018, '2026': 1732, '2031': 1602, '2030': 1917, '2027': 1851, '2024': 1245, '2028': 1024, '2021': 848, '2019': 488, '2029': 1466, '2018': 450, '2020': 709, '2025': 1216, '2023': 1005, '2022': 532, '2017': 438, '2035': 187}
+rated=24209 blank_OCR_excluded_from_rate_denominators=5519
+Lane_Miles null=4472 zero=4 with_value=25252
+Lane_Miles null/zero segments are counted in segment counts and excluded only from lane-mile sums (they contribute 0); no OCR value is mapped from a numeric sentinel - EstimatedOCR is a text field, blank stays 'unknown'.
